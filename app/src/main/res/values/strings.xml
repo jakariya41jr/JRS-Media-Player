@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JRS Hub</string>
+    <string name="tab_website_preview">Website Preview</string>
+    <string name="tab_github_guide">GitHub &amp; SEO</string>
+    <string name="guide_title">JRS Media Player Web Portal</string>
+    <string name="guide_subtitle">Ready to push to GitHub Pages</string>
+    <string name="cd_jrs_logo">JRS Media Player Official Logo</string>
+</resources>

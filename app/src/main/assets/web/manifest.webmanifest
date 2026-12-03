@@ -1,0 +1,16 @@
+{
+  "name": "JRS Media Player",
+  "short_name": "JRS Player",
+  "description": "Free, ad-free, 100% offline Android Hi-Fi audio and video player by Md Jakariya Hasan (jakariya41jr).",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050911",
+  "theme_color": "#00e5ff",
+  "icons": [
+    {
+      "src": "assets/images/jrs-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
